@@ -17,6 +17,12 @@
 
 .login-container button{
   margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #63717d;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
 }
 .login-container button:hover{
   background-color: #6176ab;
