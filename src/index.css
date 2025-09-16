@@ -1,0 +1,119 @@
+.login-container{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.login-container h2{
+  margin-bottom: 20px;
+
+}
+
+.login-container p{
+  margin-bottom: 10px;
+}
+
+.login-container button{
+  margin-top: 20px;
+}
+.login-container button:hover{
+  background-color: #6176ab;
+}
+
+
+/*reset-paaword-----page*/
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-color: #3e6588;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.reset-password {
+  background: #627eaf;
+  padding: 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 380px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
+.container h2 {
+  margin-bottom: 20px;
+  font-weight: bold;
+  color: #333;
+  text-decoration: solid;
+  text-transform: uppercase ;
+}
+
+.container label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  text-align: left;
+}
+
+.reset-password input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+}
+
+.reset-password button {
+  width: 100%;
+  padding: 12px;
+  background-color: #6176ab;
+  color: #141313;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.reset-password button:hover {
+  background-color: #304252;
+}
+
+
+@media (max-width: 1024px) {
+  .reset-password {
+    width: 400px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .reset-password {
+    width: 100%;
+    margin: 20px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .reset-password {
+    padding: 20px;
+  }
+
+  .reset-form input,
+  .reset-form button {
+    font-size: 14px;
+    padding: 8px;
+  }
+}
