@@ -1,13 +1,32 @@
-.login-container{
+body {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
+  align-items: center;
   height: 100vh;
+  margin: 0;
+  background-image: url("../public/login.jpeg");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
 }
+.login-container{
+ background-color: #f1f3f4;
+  padding: 50px 30px;
+  border-radius: 12px;
+  width: 100%;
+  max-width: 450px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.2);
+  text-align: center;
+}
+
 
 .login-container h2{
   margin-bottom: 20px;
+  animation-name: Login;
+  animation-duration: 5s;
+  position: relative;
+
+
 
 }
 
@@ -18,7 +37,7 @@
 .login-container button{
   margin-top: 20px;
   padding: 10px 20px;
-  background-color: #63717d;
+  background-color: #9ab5cd;
   color: #fff;
   border: none;
   border-radius: 5px;
@@ -31,24 +50,18 @@
 
 /*reset-paaword-----page*/
 
-body {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  height: 100vh;
-  margin: 0;
-  background-color: #3e6588;
-}
+
 
 .container {
   display: flex;
   justify-content: center;
   align-items: center;
   height: 100vh;
+  
 }
 
 .reset-password {
-  background: #627eaf;
+  background-color: #f7f9fa;
   padding: 30px;
   border-radius: 12px;
   width: 100%;
